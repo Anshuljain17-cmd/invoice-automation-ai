@@ -94,3 +94,9 @@ streamlit run step5_invoice_app.py
 - `step5_invoice_app.py`: Streamlit upload page with Excel export
 - `invoices/` and `ground_truth.csv`: the fictional test data
 - `sample_output/`: an example Excel export
+
+
+## Project links
+- GitHub repository: https://github.com/Anshuljain17-cmd/invoice-automation-ai
+- Portfolio: https://anshuljain17-cmd.github.io/Anshuljain.github.io/
+- LinkedIn: https://www.linkedin.com/in/anshul-jain-4a3505329/
